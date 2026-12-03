@@ -3,168 +3,115 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f7ef">
-  <meta name="description" content="Anirban Kumar is a software engineer in Jersey City who builds AI products and iOS apps. Explore his projects and work history.">
-  <meta property="og:title" content="Anirban Kumar — Software Engineer &amp; Builder">
-  <meta property="og:description" content="Independent projects, work history, and a little about me.">
+  <meta name="theme-color" content="#fcfcfa">
+  <meta name="description" content="Anirban Kumar is a software engineer in Jersey City. A little about him, where he’s worked, and the apps he’s made.">
+  <meta property="og:title" content="Anirban Kumar">
+  <meta property="og:description" content="Software engineer in Jersey City. Work, iPhone apps, and a little about me.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://anirbankumar.github.io/img/anirban-banff.jpg">
-  <title>Anirban Kumar — Software Engineer &amp; Builder</title>
+  <title>Anirban Kumar · Software engineer</title>
   <link rel="icon" href="./img/monogram.svg" type="image/svg+xml">
-  <link rel="preload" href="./fonts/InstrumentSerif/InstrumentSerif-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="./fonts/DMSans/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./css/style.css">
   <script src="./js/main.js" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#home">Skip to content</a>
-  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
-    <symbol id="file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z M14 3v5h4 M9 12h6 M9 16h6"/></symbol>
-    <symbol id="pin" viewBox="0 0 24 24"><path d="M19 10c0 5.1-7 11-7 11S5 15.1 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
-    <symbol id="mountains" viewBox="0 0 40 22"><path d="m1 20 12-16 10 16 M9 10l4 3 3-4 M18 13l8-11 13 18 M22 8l4 3 3-4 M2 20h36"/></symbol>
-    <symbol id="tiles" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1"/><rect x="14" y="14" width="6.5" height="6.5" rx="1"/></symbol>
-  </svg>
-
+<body id="home">
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="#home" aria-label="Anirban Kumar, home"><span class="monogram" aria-hidden="true">ak.</span><span>Anirban Kumar</span></a>
-      <button class="menu-toggle" aria-controls="site-nav" aria-expanded="false" hidden>Menu<span class="menu-lines" aria-hidden="true"></span></button>
-      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a href="#about">About Me</a>
+      <a class="brand" href="#home" aria-label="Anirban Kumar, home">Anirban Kumar</a>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="#about">About me</a>
         <a href="#experience">Work</a>
         <a href="#projects">Projects</a>
-        <a class="contact-button" href="#contact"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Get in touch</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="hero" id="home" aria-labelledby="intro-title">
-      <div class="shell hero-inner">
-        <div class="hero-copy">
-          <p class="profession">Software engineer &amp; builder</p>
-          <h1 id="intro-title">Anirban<br><em>Kumar.</em></h1>
-          <p class="intro">I build AI products and iOS apps. Currently at <strong>JPMorgan Chase</strong> and building <strong>Arrow.AI</strong>.</p>
-          <div class="hero-actions">
-            <a class="button primary" href="#projects"><svg class="icon" aria-hidden="true"><use href="#tiles"/></svg>Explore projects</a>
-            <a class="button secondary" href="./img/Anirban-Resume-2026.pdf" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>Résumé</a>
-          </div>
-          <p class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Jersey City, NJ<span class="local-time" hidden>Local time <time></time></span></p>
-        </div>
-        <div class="portrait-area">
-          <figure class="photo-print">
-            <img src="./img/anirban-banff.jpg" alt="Anirban standing beside a turquoise lake in the mountains of Banff" width="1200" height="1800" fetchpriority="high">
-            <figcaption><svg class="mountain-icon icon" aria-hidden="true"><use href="#mountains"/></svg>Banff, Alberta</figcaption>
-          </figure>
-          <div class="compass" aria-hidden="true">
-            <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width=".8"/><circle cx="50" cy="50" r="42.5" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray=".8 4.76"/>
-              <g fill="currentColor" font-family="Georgia, serif" font-size="10" text-anchor="middle"><text x="50" y="19">N</text><text x="50" y="88">S</text><text x="15" y="54">W</text><text x="84" y="54">E</text></g>
-              <g stroke="currentColor" stroke-width=".85"><path d="m50 24 5 21 20 5-20 5-5 22-5-22-20-5 20-5Z" fill="#f2ecd6"/><path d="m50 24 0 26-5-5ZM75 50H50l5-5ZM50 77V50l5 5ZM25 50h25l-5 5Z" fill="currentColor"/><path d="m36 36 14 10 14-10-10 14 10 14-14-10-14 10 10-14Z" fill="none"/></g><circle cx="50" cy="50" r="2.6" fill="currentColor"/>
-            </svg>
-          </div>
-        </div>
+  <main class="shell" id="main">
+    <section class="about" id="about" aria-labelledby="intro-title">
+      <h1 id="intro-title">Hey, I’m Anirban.</h1>
+      <div class="intro-copy">
+        <p class="lead">I live in Jersey City and write software at JPMorgan Chase. I also make apps of my own, including <a href="https://tryarrow.ai/">Arrow.AI</a>.</p>
+        <p>I got my start making iPhone apps. I studied computer science and IT at Rutgers and went to Apple’s developer conference on scholarships in 2017 and 2019.</p>
+        <p>I like hiking, building LEGO sets, and rewatching <cite>The Office</cite>.</p>
+      </div>
+      <figure class="portrait">
+        <img src="./img/anirban-banff.jpg" width="1200" height="1800" fetchpriority="high" alt="Me standing by a turquoise lake in Banff">
+        <figcaption>Banff, Alberta</figcaption>
+      </figure>
+    </section>
+
+    <section class="page-section" id="experience" aria-labelledby="work-title">
+      <div class="section-heading">
+        <h2 id="work-title">Work</h2>
+        <a class="resume-link" href="./img/Anirban-Resume-2026.pdf" target="_blank" rel="noopener">Résumé <span>(PDF)</span></a>
+      </div>
+      <div class="jobs">
+        <article class="job"><h3>JPMorgan Chase</h3><ul><li><span>Senior Associate Software Engineer</span><span class="dates">Nov 2025 – Present</span></li></ul></article>
+        <article class="job"><h3>Arrow.AI</h3><ul><li><span>Founder</span><span class="dates">Sep 2024 – Present</span></li></ul></article>
+        <article class="job"><h3>Meta</h3><ul><li><span>Senior Software Engineer</span><span class="dates">Mar 2024 – Nov 2025</span></li></ul></article>
+        <article class="job"><h3>Capital One</h3><ul>
+          <li><span>Senior Associate Software Engineer</span><span class="dates">Aug 2023 – Feb 2024</span></li>
+          <li><span>Associate Software Engineer</span><span class="dates">Aug 2022 – Aug 2023</span></li>
+          <li><span>Software Engineer</span><span class="dates">Jun 2021 – Aug 2021</span></li>
+        </ul></article>
+        <article class="job"><h3>T-Mobile</h3><ul><li><span>Software Engineer</span><span class="dates">Oct 2020 – May 2021</span></li></ul></article>
       </div>
     </section>
 
-    <section class="about section" id="about" aria-labelledby="about-title">
-      <div class="shell section-split">
-        <h2 id="about-title">About <em>me.</em></h2>
-        <div class="bio">
-          <p>I got my start making iOS apps. Apple awarded me scholarships to attend WWDC in 2017 and 2019.</p>
-          <p>I studied Computer Science and Information Technology at Rutgers. These days I’m building Arrow.AI, a web and iOS app that brings several AI models together.</p>
-          <p>Away from the keyboard, I like getting out on a trail, building with LEGO, or settling in for another episode of <cite>The Office</cite>.</p>
+    <section class="page-section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects by platform" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button type="button" data-filter="ios" aria-pressed="false">iOS</button>
         </div>
       </div>
-    </section>
-
-    <section class="experience section" id="experience" aria-labelledby="experience-title">
-      <div class="shell section-split">
-        <h2 id="experience-title">Work <em>history.</em></h2>
-        <div class="jobs">
-          <article class="job"><h3>JPMorgan Chase</h3><ul><li><span>Senior Associate Software Engineer</span><span class="dates">Nov 2025 – Present</span></li></ul></article>
-          <article class="job"><h3>Arrow.AI</h3><ul><li><span>Founder</span><span class="dates">Sep 2024 – Present</span></li></ul></article>
-          <article class="job"><h3>Meta</h3><ul><li><span>Senior Software Engineer</span><span class="dates">Mar 2024 – Nov 2025</span></li></ul></article>
-          <article class="job"><h3>Capital One</h3><ul>
-            <li><span>Senior Associate Software Engineer</span><span class="dates">Aug 2023 – Feb 2024</span></li>
-            <li><span>Associate Software Engineer</span><span class="dates">Aug 2022 – Aug 2023</span></li>
-            <li><span>Software Engineer</span><span class="dates">Jun 2021 – Aug 2021</span></li>
-          </ul></article>
-          <article class="job"><h3>T-Mobile</h3><ul><li><span>Software Engineer</span><span class="dates">Oct 2020 – May 2021</span></li></ul></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="projects section" id="projects" aria-labelledby="projects-title">
-      <div class="shell">
-        <div class="section-heading">
-          <h2 id="projects-title">Selected <em>projects.</em></h2>
-          <div class="filters" aria-label="Filter projects by platform" role="group" hidden>
-            <button type="button" data-filter="all" aria-pressed="true">All</button>
-            <button type="button" data-filter="web" aria-pressed="false">Web</button>
-            <button type="button" data-filter="ios" aria-pressed="false">iOS</button>
+      <p class="sr-only" role="status" id="project-status"></p>
+      <div class="project-list">
+        <article class="project" data-platform="ios web">
+          <img class="app-icon" src="./img/arrow-ai.jpg" alt="" width="56" height="56" loading="lazy">
+          <div><h3>Arrow.AI</h3><p>One place to chat with Claude, Gemini, and other AI models. You can ask them about a document or a photo, too.</p></div>
+          <div class="project-links">
+            <a href="https://tryarrow.ai/" target="_blank" rel="noopener" aria-label="Arrow.AI web app">Web app</a>
+            <a href="https://apps.apple.com/us/app/arrowai-ai-chatbot-assistant/id6618111835" target="_blank" rel="noopener" aria-label="Arrow.AI on the App Store">App Store</a>
           </div>
-        </div>
-        <p class="sr-only" role="status" id="project-status"></p>
-        <div class="project-grid">
-          <article class="project-card" data-platform="ios web">
-            <div class="project-art arrow-art" aria-hidden="true">
-              <span class="art-tag">iOS &amp; Web</span>
-              <img class="app-icon" src="./img/arrow-ai.jpg" width="512" height="512" alt="">
-            </div>
-            <div class="project-info">
-              <h3>Arrow.AI</h3>
-              <p>Chat with different AI models and ask questions about your images and documents.</p>
-              <div class="project-links">
-                <a class="project-main-link" href="https://tryarrow.ai/" target="_blank" rel="noopener" aria-label="Arrow.AI web app">Web app</a>
-                <a href="https://apps.apple.com/us/app/arrowai-ai-chatbot-assistant/id6618111835" target="_blank" rel="noopener" aria-label="Arrow.AI on the App Store">App Store</a>
-              </div>
-            </div>
-          </article>
-          <article class="project-card" data-platform="ios">
-            <div class="project-art editor-art" aria-hidden="true">
-              <span class="art-tag">iOS app</span>
-              <img class="app-icon" src="./img/magic-editor-ai.jpg" width="512" height="512" alt="">
-            </div>
-            <div class="project-info">
-              <h3>MagicEditor.AI</h3>
-              <p>Describe a photo edit to remove an object, change the background, or try a new style.</p>
-              <div class="project-links">
-                <a class="project-main-link" href="https://apps.apple.com/us/app/magiceditor-ai/id6751660496" target="_blank" rel="noopener" aria-label="MagicEditor.AI on the App Store">App Store</a>
-              </div>
-            </div>
-          </article>
-          <a class="project-card" data-platform="web" href="https://thelistly.com" target="_blank" rel="noopener">
-            <div class="project-art listly-art" aria-hidden="true"><span class="art-tag">Web app</span><img class="house-study" src="./img/listly-study.webp" alt="" width="920" height="550"></div>
-            <div class="project-info"><h3>The Listly</h3><p>Turn property photos into real estate listing descriptions with AI.</p></div>
-          </a>
-          <a class="project-card" data-platform="ios" href="https://apps.apple.com/us/app/this-or-that-polls/id1506618182" target="_blank" rel="noopener">
-            <div class="project-art polls-art" aria-hidden="true">
-              <span class="art-tag">iOS app</span>
-              <div class="poll-sheets"><div class="poll-paper"><span class="poll-question">Mountains or ocean?</span><span class="poll-result"><span>Mountains</span><b>64%</b></span><span class="poll-result ocean"><span>Ocean</span><b>36%</b></span></div></div>
-            </div>
-            <div class="project-info"><h3>This or That Polls</h3><p>Ask a two-choice question, vote anonymously, and see where you land.</p></div>
-          </a>
-          <a class="project-card" data-platform="ios" href="https://apps.apple.com/us/app/locate-it-ar/id1471881053" target="_blank" rel="noopener">
-            <div class="project-art locate-art" aria-hidden="true">
-              <span class="art-tag">iOS app</span>
-              <svg class="route" viewBox="0 0 360 210" preserveAspectRatio="xMidYMid slice">
-                <g fill="none" stroke="#965f44" stroke-width="2" stroke-dasharray="4 5" stroke-linecap="round"><path d="M-9 166c35-29 52-11 72-10s43-5 35-18-40-16-29-33 48-15 67 4 43 44 65 24l19-18"/></g>
-                <circle cx="63" cy="156" r="5" fill="#faf0dd" stroke="#975b40" stroke-width="2"/>
-                <ellipse cx="219" cy="119" rx="30" ry="10" fill="none" stroke="#985e43" opacity=".4"/><ellipse cx="219" cy="119" rx="17" ry="5" fill="#bd8e71" opacity=".7"/>
-                <g class="map-pin"><path d="M219 117s-22-25-22-42a22 22 0 1 1 44 0c0 17-22 42-22 42Z" fill="#ae5837" stroke="#82442f" stroke-width="1.7"/><circle cx="219" cy="76" r="8" fill="#f0d8bd"/></g>
-              </svg>
-            </div>
-            <div class="project-info"><h3>Locate It AR</h3><p>Save a place and find it again with a pin in your iPhone’s camera view.</p></div>
-          </a>
-        </div>
+        </article>
+        <article class="project" data-platform="ios">
+          <img class="app-icon" src="./img/magic-editor-ai.jpg" alt="" width="56" height="56" loading="lazy">
+          <div><h3>MagicEditor.AI</h3><p>A photo editor you can give instructions to, like “remove the person in the background.”</p></div>
+          <div class="project-links"><a href="https://apps.apple.com/us/app/magiceditor-ai/id6751660496" target="_blank" rel="noopener" aria-label="MagicEditor.AI on the App Store">App Store</a></div>
+        </article>
+        <article class="project" data-platform="web">
+          <img class="app-icon" src="./img/listly.png" alt="" width="56" height="56" loading="lazy">
+          <div><h3>The Listly</h3><p>Drafts a real estate listing from photos of the property.</p></div>
+          <div class="project-links"><a href="https://thelistly.com" target="_blank" rel="noopener" aria-label="The Listly web app">Web app</a></div>
+        </article>
+        <article class="project" data-platform="ios">
+          <img class="app-icon" src="./img/this-or-that.jpg" alt="" width="56" height="56" loading="lazy">
+          <div><h3>This or That Polls</h3><p>A polling app for questions with two answers. Anyone can ask a question, and votes are anonymous.</p></div>
+          <div class="project-links"><a href="https://apps.apple.com/us/app/this-or-that-polls/id1506618182" target="_blank" rel="noopener" aria-label="This or That Polls on the App Store">App Store</a></div>
+        </article>
+        <article class="project" data-platform="ios">
+          <img class="app-icon" src="./img/locate-it-ar.jpg" alt="" width="56" height="56" loading="lazy">
+          <div><h3>Locate It AR</h3><p>Save where you parked, then look through your iPhone’s camera to see the pin marking your spot.</p></div>
+          <div class="project-links"><a href="https://apps.apple.com/us/app/locate-it-ar/id1471881053" target="_blank" rel="noopener" aria-label="Locate It AR on the App Store">App Store</a></div>
+        </article>
       </div>
     </section>
   </main>
 
-  <footer id="contact" class="contact section" aria-labelledby="contact-title">
-    <div class="shell">
-      <div class="contact-main"><h2 id="contact-title">Get in <em>touch.</em></h2><a class="contact-email" href="mailto:anisingh2000@gmail.com"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>anisingh2000@gmail.com</a></div>
-      <div class="footer-bottom"><span>© <span id="current-year">2026</span> Anirban Kumar</span><nav aria-label="Social profiles"><a href="https://github.com/anirbankumar" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/anirbankumar/" target="_blank" rel="noopener">LinkedIn</a></nav></div>
+  <footer class="shell page-section" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Say hello</h2>
+    <div class="contact-links">
+      <a class="email" href="mailto:anisingh2000@gmail.com">anisingh2000@gmail.com</a>
+      <nav aria-label="Social profiles">
+        <a href="https://github.com/anirbankumar" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/anirbankumar/" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
     </div>
   </footer>
 </body>

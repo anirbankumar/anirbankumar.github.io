@@ -1,26 +1,6 @@
-const year = document.getElementById("current-year");
-year.textContent = new Date().getFullYear();
-
-const localTime = document.querySelector(".local-time");
-const clock = localTime.querySelector("time");
-const jerseyTime = new Intl.DateTimeFormat("en-US", {
-  timeZone: "America/New_York",
-  hour: "numeric",
-  minute: "2-digit",
-});
-
-function updateClock() {
-  const now = new Date();
-  clock.dateTime = now.toISOString();
-  clock.textContent = jerseyTime.format(now);
-}
-updateClock();
-localTime.hidden = false;
-window.setInterval(updateClock, 15000);
-
 const filters = document.querySelector(".filters");
 const filterButtons = [...filters.querySelectorAll("button")];
-const projects = [...document.querySelectorAll(".project-card")];
+const projects = [...document.querySelectorAll(".project")];
 const filterStatus = document.getElementById("project-status");
 
 filters.addEventListener("click", (event) => {
@@ -42,42 +22,7 @@ filters.addEventListener("click", (event) => {
 filters.hidden = false;
 
 const header = document.querySelector(".site-header");
-const menu = document.querySelector(".menu-toggle");
-const nav = document.getElementById("site-nav");
-const links = [...nav.querySelectorAll('a[href^="#"]')];
-menu.hidden = false;
-
-function closeMenu() {
-  menu.setAttribute("aria-expanded", "false");
-}
-menu.addEventListener("click", () => {
-  menu.setAttribute("aria-expanded", String(menu.getAttribute("aria-expanded") !== "true"));
-});
-nav.addEventListener("click", (event) => {
-  const link = event.target.closest("a");
-  if (!link || menu.getAttribute("aria-expanded") !== "true") return;
-  closeMenu();
-  // Keep keyboard navigation at the destination after the mobile links collapse.
-  const heading = document.querySelector(link.hash)?.querySelector("h2");
-  if (heading) {
-    heading.tabIndex = -1;
-    heading.focus({ preventScroll: true });
-  }
-});
-document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
-    closeMenu();
-    menu.focus();
-  }
-});
-document.addEventListener("click", (event) => {
-  if (!header.contains(event.target)) closeMenu();
-});
-header.addEventListener("focusout", (event) => {
-  if (!header.contains(event.relatedTarget)) closeMenu();
-});
-window.matchMedia("(max-width: 45rem)").addEventListener("change", closeMenu);
-
+const links = [...document.querySelectorAll('#site-nav a[href^="#"]')];
 const sections = links.map((link) => document.querySelector(link.hash));
 let framePending = false;
 function updateNavigation() {
