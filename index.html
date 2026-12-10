@@ -12,19 +12,25 @@
   <title>Anirban Kumar · Software engineer</title>
   <link rel="icon" href="./img/monogram.svg" type="image/svg+xml">
   <link rel="preload" href="./fonts/DMSans/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./css/style.css?v=70625d52edcb">
-  <script src="./js/main.js?v=14b27c812a51" defer></script>
+  <link rel="stylesheet" href="./css/style.css?v=79c2f5754a22">
+  <script src="./js/main.js?v=6529ef34517a" defer></script>
 </head>
 <body id="home">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="#home" aria-label="Anirban Kumar, home">Anirban Kumar</a>
+      <a class="brand" href="#home" aria-label="Anirban Kumar, home"><span class="asterisk" aria-hidden="true"></span>Anirban Kumar</a>
       <nav id="site-nav" aria-label="Main navigation">
         <a href="#about">About me</a>
         <a href="#experience">Work</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
+        <button class="motion-toggle" type="button" aria-label="Pause motion" title="Pause motion" hidden>
+          <svg viewBox="0 0 16 16" aria-hidden="true" width="16" height="16">
+            <path class="pause-icon" d="M5.5 4v8m5-8v8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+            <path class="play-icon" d="M5 3.5 12 8l-7 4.5z" fill="currentColor"/>
+          </svg>
+        </button>
       </nav>
     </div>
   </header>
